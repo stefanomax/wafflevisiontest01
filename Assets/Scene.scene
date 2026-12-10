@@ -6,6 +6,7 @@
     - !<own> 0005641c-028d-459a-0000-000000014b4d
     - !<own> f5d74682-203a-4970-81ea-9fa7b88c96bb
     - !<own> 72349623-7ef5-4ff5-9dc7-901e23fa413f
+    - !<own> 398d74ac-caed-4123-b8bf-089addc7969b
   layers: !<Layers/267ee9a7-aff2-4f9d-9a49-f71214747d03>
     userLayers:
       - id: 1
@@ -732,6 +733,21 @@
     - !<own> 4051028a-c608-4a97-b3d5-1a3912a7c007
   Components:
     []
+- !<SceneObject/398d74ac-caed-4123-b8bf-089addc7969b>
+  PrefabRemaps:
+    []
+  Name: AiPreviewAgent Handler
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6e6de7ea-233c-4021-b30b-2429b3d8b81c
 - !<SceneObject/3a794764-c758-4d72-9d89-bf3ed978113f>
   PrefabRemaps:
     []
@@ -769,11 +785,6 @@
   Enabled: true
   ScriptAsset: !<reference> 8985a675-3888-44a5-afca-950af6fbc6c4
   ScriptInputsDefault:
-    crystalMesh: true
-    ringMesh: true
-    pyramidMesh: true
-    orbMesh: true
-    glowMaterial: true
     briefingVoice: true
     distance: true
     orbitRadius: true
@@ -782,11 +793,11 @@
     {}
   ScriptInputs:
     "":
-      crystalMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
-      ringMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
-      pyramidMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
-      orbMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
-      glowMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      crystalMesh: !<reference.RenderMesh> e2621ac2-9af3-4b94-8832-09893e530749
+      ringMesh: !<reference.RenderMesh> 3c74d6be-82f3-4a87-97bc-a5ab18b49baa
+      pyramidMesh: !<reference.RenderMesh> aeb53f71-56a1-4378-b20d-e7f251c36c48
+      orbMesh: !<reference.RenderMesh> bb76b8be-a550-4eb1-8144-113c399203f8
+      glowMaterial: !<reference.Material> 3ca5982c-79dd-48dc-956a-57f1c7965577
       briefingVoice: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
       distance: !<float> 130.000000
       orbitRadius: !<float> 55.000000
@@ -1119,6 +1130,22 @@
     - !<own> 4c195c04-c397-454e-bd08-3485f37d84fe
   Components:
     []
+- !<ScriptComponent/6e6de7ea-233c-4021-b30b-2429b3d8b81c>
+  PrefabRemaps:
+    []
+  Name: AgentInspectScript
+  Enabled: true
+  ScriptAsset: !<reference> 0b25079c-f5bf-4c6d-96c4-f43b89dfa213
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/7037a633-4899-4f2e-bc97-2e3f35395687>
   PrefabRemaps:
     []
