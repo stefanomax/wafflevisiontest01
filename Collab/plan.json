@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "rev": 2,
+  "rev": 6,
   "ideas": [],
   "talk": [
     {
@@ -9,6 +9,17 @@
       "role": "system",
       "by": null,
       "text": "Stefano plans now."
+    },
+    {
+      "id": "dc0b5a0c",
+      "ts": 1796902062544,
+      "role": "planner",
+      "by": {
+        "peerId": "d812947f46b3",
+        "name": "Stefano",
+        "color": "#9EC5FF"
+      },
+      "text": "a lens that turns items on a calendar app into fantasy 3d objects floating around, reminder the user. also a voice tells them today you need to do a,b and c"
     }
   ],
   "manager": {
@@ -16,12 +27,32 @@
     "name": "Stefano",
     "color": "#9EC5FF"
   },
-  "status": "ideas",
-  "tasks": [],
-  "notes": [],
-  "source": null,
-  "draftedAt": 0,
-  "sentAt": 0,
+  "status": "sent",
+  "tasks": [
+    {
+      "id": "d083d246",
+      "title": "a lens that turns items on a calendar app into fantasy 3d",
+      "prompt": "a lens that turns items on a calendar app into fantasy 3d objects floating around, reminder the user. also a voice tells them today you need to do a,b and c",
+      "area": {
+        "objects": [
+          "ALensThatTurns"
+        ],
+        "folders": [
+          "Assets/ALensThatTurns"
+        ],
+        "scripts": []
+      },
+      "owner": "d812947f46b3",
+      "sent": true,
+      "boxId": "8f397c6b"
+    }
+  ],
+  "notes": [
+    "Split evenly from the ideas: one task per idea, each with a folder and an object of its own. Edit them before sending."
+  ],
+  "source": "even",
+  "draftedAt": 1796902086510,
+  "sentAt": 1796902107093,
   "ratings": null,
   "guide": null,
   "ask": null
