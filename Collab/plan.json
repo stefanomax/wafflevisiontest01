@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "rev": 6,
+  "rev": 7,
   "ideas": [],
   "talk": [
     {
@@ -20,6 +20,17 @@
         "color": "#9EC5FF"
       },
       "text": "a lens that turns items on a calendar app into fantasy 3d objects floating around, reminder the user. also a voice tells them today you need to do a,b and c"
+    },
+    {
+      "id": "71beb540",
+      "ts": 1796902931721,
+      "role": "suggest",
+      "by": {
+        "peerId": "9fb61bf0d921",
+        "name": "Enwin",
+        "color": "#4CC9F0"
+      },
+      "text": "idk TT"
     }
   ],
   "manager": {
