@@ -25,11 +25,19 @@
   VersionPrerelease: ""
   UpdateOrder: 0
   RunInEditor: false
-  ComponentUid: 00000000-0000-0000-0000-000000000000
+  ComponentUid: 51523233-896e-46c7-b32a-5a101239ccd7
   ExportUid: 00000000-0000-0000-0000-000000000000
   PackagePolicy: CanBeUnpacked
   ScriptInputsHidden:
-    {}
+    briefingVoice: false
+    crystalMesh: false
+    distance: false
+    glowMaterial: false
+    orbMesh: false
+    orbitRadius: false
+    pyramidMesh: false
+    ringMesh: false
+    speakBriefing: false
   ScriptTypesHidden:
     {}
   ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
@@ -39,10 +47,25 @@
   Attachments:
     []
   DefaultScriptInputs:
-    -
-      {}
+    - crystalMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      ringMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      pyramidMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      orbMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      glowMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      briefingVoice: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      distance: !<float> 130.000000
+      orbitRadius: !<float> 55.000000
+      speakBriefing: true
   ScriptTypes:
     -
       {}
   InputLines:
-    []
+    - // @input Asset.RenderMesh crystalMesh
+    - // @input Asset.RenderMesh ringMesh
+    - // @input Asset.RenderMesh pyramidMesh
+    - // @input Asset.RenderMesh orbMesh
+    - // @input Asset.Material glowMaterial
+    - '// @input Asset.AudioTrackAsset briefingVoice {"hint":"Spoken briefing clip played at start"}'
+    - '// @input float distance = 130 {"hint":"Distance in front of the wearer (cm)"}'
+    - // @input float orbitRadius = 55
+    - // @input bool speakBriefing = true

@@ -5,6 +5,7 @@
     - !<own> 00000000-0000-0065-0000-000000000064
     - !<own> 0005641c-028d-459a-0000-000000014b4d
     - !<own> f5d74682-203a-4970-81ea-9fa7b88c96bb
+    - !<own> 72349623-7ef5-4ff5-9dc7-901e23fa413f
   layers: !<Layers/267ee9a7-aff2-4f9d-9a49-f71214747d03>
     userLayers:
       - id: 1
@@ -761,6 +762,38 @@
     - !<own> 54130007-65c1-48d3-b9df-0866d8112e01
   Components:
     []
+- !<ScriptComponent/3b854f99-e2bb-43c6-a92a-9da8fb139b7d>
+  PrefabRemaps:
+    []
+  Name: CalendarFantasyReminders
+  Enabled: true
+  ScriptAsset: !<reference> 8985a675-3888-44a5-afca-950af6fbc6c4
+  ScriptInputsDefault:
+    crystalMesh: true
+    ringMesh: true
+    pyramidMesh: true
+    orbMesh: true
+    glowMaterial: true
+    briefingVoice: true
+    distance: true
+    orbitRadius: true
+    speakBriefing: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      crystalMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      ringMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      pyramidMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      orbMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      glowMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      briefingVoice: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      distance: !<float> 130.000000
+      orbitRadius: !<float> 55.000000
+      speakBriefing: true
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/3de2c7ea-1525-465a-9056-68565a4014a7>
   PrefabRemaps:
     []
@@ -1116,6 +1149,21 @@
     - !<own> 879ce45b-bd5e-40ff-a3fe-d821523427e4
   Components:
     - !<own> 64f27597-c99d-4c59-8a08-05459cc2258d
+- !<SceneObject/72349623-7ef5-4ff5-9dc7-901e23fa413f>
+  PrefabRemaps:
+    []
+  Name: ALensThatTurns_Reminders
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 3b854f99-e2bb-43c6-a92a-9da8fb139b7d
 - !<SceneObject/74d13517-1dbf-42e6-b536-27afc4909c65>
   PrefabRemaps:
     []
