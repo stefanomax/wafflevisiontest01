@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "rev": 7,
+  "rev": 13,
   "ideas": [],
   "talk": [
     {
@@ -31,6 +31,20 @@
         "color": "#4CC9F0"
       },
       "text": "idk TT"
+    },
+    {
+      "id": "730c624d",
+      "ts": 1796903093186,
+      "role": "system",
+      "by": null,
+      "text": "Enwin is the leader now and plans."
+    },
+    {
+      "id": "904d7c88",
+      "ts": 1796905082082,
+      "role": "system",
+      "by": null,
+      "text": "Stefano is the leader now and plans."
     }
   ],
   "manager": {
